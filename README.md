@@ -81,14 +81,3 @@ This repository contains my **BS Computer Science study materials**, including l
 
 This repository is part of my BS Computer Science learning journey. My goal is to strengthen my algorithmic thinking, improve problem-solving skills, and understand how to design efficient algorithms for computational problems.
 
-## 🤝 Feedback
-
-Suggestions and corrections are welcome. Feel free to open an issue or share feedback to help improve the learning resources.
-
-## 📄 Disclaimer
-
-This repository is maintained for educational and personal study purposes. The materials may be updated as I progress through the course.
-
----
-
-**Made with 💻 and 📚 as part of my BS Computer Science journey.**
